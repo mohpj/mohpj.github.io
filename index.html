@@ -553,5 +553,34 @@ footer a:hover{color:#fff}
 </div></footer>
 
 
+<script>
+(function(){
+  var stage=document.getElementById('logoStage');
+  var tilt=document.getElementById('logoTilt');
+  var spot=document.getElementById('heroSpot');
+  var hero=document.querySelector('.hero');
+  if(stage){stage.classList.add('play');
+    stage.addEventListener('click',function(){stage.classList.remove('play');void stage.offsetWidth;stage.classList.add('play');});
+  }
+  if(hero&&tilt){
+    hero.addEventListener('pointermove',function(e){
+      var r=hero.getBoundingClientRect();
+      var x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+      tilt.style.transform='rotateY('+(x*16)+'deg) rotateX('+(-y*13)+'deg)';
+      if(spot){spot.style.left=(e.clientX-r.left)+'px';spot.style.top=(e.clientY-r.top)+'px';}
+    });
+    hero.addEventListener('pointerleave',function(){tilt.style.transform='';});
+  }
+  document.querySelectorAll('.proj').forEach(function(c){
+    c.addEventListener('pointermove',function(e){
+      var r=c.getBoundingClientRect();
+      c.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
+      c.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');
+    });
+  });
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+})();
+</script>
 </body>
 </html>
