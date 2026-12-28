@@ -599,5 +599,19 @@ footer a:hover{color:#fff}
   document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
 })();
 </script>
+<script>
+(function(){function go(){document.querySelectorAll('.piece').forEach(function(el,i){
+var dx=el.style.getPropertyValue('--dx')||'0px',dy=el.style.getPropertyValue('--dy')||'0px';
+if(el.classList.contains('piece-core')){dx='70px';dy='-110px';}
+el.animate([
+{transform:'translate(0,0) rotate(0deg) scale(1)',offset:0},
+{transform:'translate(0,0) rotate(0deg) scale(1)',offset:.12},
+{transform:'translate('+dx+','+dy+') rotate(14deg) scale(1.08)',offset:.32},
+{transform:'translate('+dx+','+dy+') rotate(16deg) scale(1.09)',offset:.45},
+{transform:'translate(0,0) rotate(0deg) scale(1)',offset:.62},
+{transform:'translate(0,0) rotate(0deg) scale(1)',offset:1}
+],{duration:6000,delay:i*70,iterations:Infinity,easing:'ease-in-out'});});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
+</script>
 </body>
 </html>
