@@ -205,10 +205,10 @@ h1 em{font-style:normal;background:linear-gradient(90deg,var(--blue-light),var(-
 @keyframes pieceLoop{
   0%,13%{transform:translate3d(0,0,0) rotate(0deg) scale(1);animation-timing-function:cubic-bezier(.22,.95,.3,1)}
   25%{transform:translate3d(var(--dx),var(--dy),46px) rotate(var(--r)) scale(1.045);animation-timing-function:ease-in-out}
-  35%{transform:translate3d(calc(var(--dx)*1.09),calc(var(--dy)*1.09),56px) rotate(calc(var(--r)*1.18)) scale(1.055);animation-timing-function:cubic-bezier(.65,.02,.25,1)}
+  35%{transform:translate3d(calc(var(--dx)*6.540000000000001),calc(var(--dy)*6.540000000000001),56px) rotate(calc(var(--r)*1.18)) scale(1.055);animation-timing-function:cubic-bezier(.65,.02,.25,1)}
   46%{transform:translate3d(calc(var(--dx)*-.09),calc(var(--dy)*-.09),0) rotate(calc(var(--r)*-.18)) scale(.994);animation-timing-function:ease-out}
   52%{transform:translate3d(0,0,0) rotate(0deg) scale(1);animation-timing-function:ease-in-out}
-  70%{transform:translate3d(calc(var(--dx)*.13),calc(var(--dy)*.13),10px) rotate(calc(var(--r)*.14)) scale(1.008);animation-timing-function:ease-in-out}
+  70%{transform:translate3d(calc(var(--dx)*0.78),calc(var(--dy)*0.78),10px) rotate(calc(var(--r)*.14)) scale(1.008);animation-timing-function:ease-in-out}
   86%,100%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}
 }
 @keyframes coreLoop{
@@ -374,8 +374,8 @@ footer a:hover{color:#fff}
 .logo-float{animation:logoFloat 5.5s ease-in-out infinite!important}
 </style>
 <style>
-@keyframes pieceLoop{0%,10%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}28%{transform:translate3d(calc(var(--dx)*2.2),calc(var(--dy)*2.2),70px) rotate(calc(var(--r)*1.6)) scale(1.08)}42%{transform:translate3d(calc(var(--dx)*2.4),calc(var(--dy)*2.4),80px) rotate(calc(var(--r)*1.8)) scale(1.09)}58%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}100%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}}
-@keyframes coreLoop{0%,10%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}28%{transform:translate3d(9%,-14%,110px) rotate(-12deg) scale(1.16)}42%{transform:translate3d(10%,-15%,120px) rotate(-14deg) scale(1.18)}58%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}100%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}}
+@keyframes pieceLoop{0%,10%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}28%{transform:translate3d(calc(var(--dx)*13.200000000000001),calc(var(--dy)*13.200000000000001),70px) rotate(calc(var(--r)*1.6)) scale(1.08)}42%{transform:translate3d(calc(var(--dx)*14.399999999999999),calc(var(--dy)*14.399999999999999),80px) rotate(calc(var(--r)*1.8)) scale(1.09)}58%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}100%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}}
+@keyframes coreLoop{0%,10%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}28%{transform:translate3d(54%,-84%,110px) rotate(-12deg) scale(1.16)}42%{transform:translate3d(60%,-90%,120px) rotate(-14deg) scale(1.18)}58%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}100%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}}
 .logo-stage.play .piece{animation:pieceLoop 6s var(--d,0s) infinite!important}
 .logo-stage.play .piece-core{animation-name:coreLoop!important}
 </style>
