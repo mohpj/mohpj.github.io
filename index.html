@@ -383,7 +383,7 @@ footer a:hover{color:#fff}
 .piece{animation:pieceLoop 6s var(--d,0s) infinite!important}
 .piece-core{animation-name:coreLoop!important}
 </style>
-<style>.logo-stage,.logo-tilt,.logo-pieces,.piece{visibility:visible!important;opacity:1!important}.piece{animation-play-state:running!important}</style></head>
+<style>.logo-stage,.logo-tilt,.logo-pieces,.piece{visibility:visible!important;opacity:1!important}.piece{animation-play-state:running!important}</style><style>.hero-logo-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}</style></head>
 <body>
 
 <div class="smoke smoke-a" aria-hidden="true"></div>
@@ -429,15 +429,7 @@ footer a:hover{color:#fff}
             <span class="orbit orbit-1"><i></i></span>
             <span class="orbit orbit-2"><i></i></span>
             <span class="orbit orbit-3"><i></i></span>
-            <span class="logo-pieces">
-              <img class="piece" src="/assets/img/piece-1.png" alt="" style="--ox:64.2%;--oy:12.5%;--dx:90px;--dy:-165px;--r:15deg;--d:0s">
-              <img class="piece" src="/assets/img/piece-2.png" alt="" style="--ox:89.6%;--oy:42.6%;--dx:200px;--dy:-30px;--r:12deg;--d:.05s">
-              <img class="piece" src="/assets/img/piece-3.png" alt="" style="--ox:87.6%;--oy:78.7%;--dx:175px;--dy:100px;--r:17deg;--d:.10s">
-              <img class="piece" src="/assets/img/piece-4.png" alt="" style="--ox:12.3%;--oy:78.7%;--dx:-175px;--dy:100px;--r:-14deg;--d:.15s">
-              <img class="piece" src="/assets/img/piece-5.png" alt="" style="--ox:11.8%;--oy:40.5%;--dx:-200px;--dy:-40px;--r:-12deg;--d:.20s">
-              <img class="piece" src="/assets/img/piece-6.png" alt="" style="--ox:34.1%;--oy:14.1%;--dx:-105px;--dy:-160px;--r:-16deg;--d:.25s">
-              <img class="piece piece-core" src="/assets/img/piece-core.png" alt="لوگوی AI Catalyst" style="--ox:56.3%;--oy:52.1%;--d:.06s">
-            </span>
+            <span class="logo-pieces"><object class="hero-logo-svg" type="image/svg+xml" data="/assets/img/hero-logo-animated.svg" aria-label="لوگوی AI Catalyst"></object></span>
           </span>
           <span class="logo-wordmark wordmark" dir="ltr"><span class="wm-ai"><span class="wm-l" style="--i:0">A</span><span class="wm-l" style="--i:1">I</span></span><span class="wm-slash"></span><span class="wm-word"><span class="wm-l" style="--i:2">C</span><span class="wm-l" style="--i:3">a</span><span class="wm-l" style="--i:4">t</span><span class="wm-l" style="--i:5">a</span><span class="wm-l" style="--i:6">l</span><span class="wm-l" style="--i:7">y</span><span class="wm-l" style="--i:8">s</span><span class="wm-l" style="--i:9">t</span></span><span class="wm-rule"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i></span></span>
         </span>
@@ -598,20 +590,6 @@ footer a:hover{color:#fff}
   var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.12});
   document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
 })();
-</script>
-<script>
-(function(){function go(){document.querySelectorAll('.piece').forEach(function(el,i){
-var dx=el.style.getPropertyValue('--dx')||'0px',dy=el.style.getPropertyValue('--dy')||'0px';
-if(el.classList.contains('piece-core')){dx='70px';dy='-110px';}
-el.animate([
-{transform:'translate(0,0) rotate(0deg) scale(1)',offset:0},
-{transform:'translate(0,0) rotate(0deg) scale(1)',offset:.12},
-{transform:'translate('+dx+','+dy+') rotate(14deg) scale(1.08)',offset:.32},
-{transform:'translate('+dx+','+dy+') rotate(16deg) scale(1.09)',offset:.45},
-{transform:'translate(0,0) rotate(0deg) scale(1)',offset:.62},
-{transform:'translate(0,0) rotate(0deg) scale(1)',offset:1}
-],{duration:6000,delay:i*70,iterations:Infinity,easing:'ease-in-out'});});}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
 </script>
 </body>
 </html>
