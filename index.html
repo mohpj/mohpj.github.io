@@ -421,7 +421,13 @@ footer a:hover{color:#fff}
             <span class="orbit orbit-2"><i></i></span>
             <span class="orbit orbit-3"><i></i></span>
             <span class="logo-pieces">
-              <img class="piece hero-logo-img" src="/assets/img/hero-logo.svg?v=9" alt="لوگوی AI Catalyst" width="560" height="474" fetchpriority="high" decoding="async">
+              <img class="piece" src="/assets/img/piece-1.png" alt="" style="--ox:64.2%;--oy:12.5%;--dx:7%;--dy:-17.5%;--r:15deg;--d:0s">
+              <img class="piece" src="/assets/img/piece-2.png" alt="" style="--ox:89.6%;--oy:42.6%;--dx:15.5%;--dy:-3%;--r:12deg;--d:.05s">
+              <img class="piece" src="/assets/img/piece-3.png" alt="" style="--ox:87.6%;--oy:78.7%;--dx:13.5%;--dy:10.5%;--r:17deg;--d:.10s">
+              <img class="piece" src="/assets/img/piece-4.png" alt="" style="--ox:12.3%;--oy:78.7%;--dx:-13.5%;--dy:10.5%;--r:-14deg;--d:.15s">
+              <img class="piece" src="/assets/img/piece-5.png" alt="" style="--ox:11.8%;--oy:40.5%;--dx:-15.5%;--dy:-4%;--r:-12deg;--d:.20s">
+              <img class="piece" src="/assets/img/piece-6.png" alt="" style="--ox:34.1%;--oy:14.1%;--dx:-8%;--dy:-17%;--r:-16deg;--d:.25s">
+              <img class="piece piece-core" src="/assets/img/piece-core.png" alt="لوگوی AI Catalyst" style="--ox:56.3%;--oy:52.1%;--d:.06s">
             </span>
           </span>
           <span class="logo-wordmark wordmark" dir="ltr"><span class="wm-ai"><span class="wm-l" style="--i:0">A</span><span class="wm-l" style="--i:1">I</span></span><span class="wm-slash"></span><span class="wm-word"><span class="wm-l" style="--i:2">C</span><span class="wm-l" style="--i:3">a</span><span class="wm-l" style="--i:4">t</span><span class="wm-l" style="--i:5">a</span><span class="wm-l" style="--i:6">l</span><span class="wm-l" style="--i:7">y</span><span class="wm-l" style="--i:8">s</span><span class="wm-l" style="--i:9">t</span></span><span class="wm-rule"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i></span></span>
@@ -560,7 +566,9 @@ footer a:hover{color:#fff}
   var spot=document.getElementById('heroSpot');
   var hero=document.querySelector('.hero');
   if(stage){stage.classList.add('play');
-    stage.addEventListener('click',function(){stage.classList.remove('play');void stage.offsetWidth;stage.classList.add('play');});
+    function replay(){stage.classList.remove('play');void stage.offsetWidth;stage.classList.add('play');}
+    stage.addEventListener('click',replay);
+    stage.addEventListener('pointerenter',replay);
   }
   if(hero&&tilt){
     hero.addEventListener('pointermove',function(e){
