@@ -164,7 +164,7 @@ h1 em{font-style:normal;background:linear-gradient(90deg,var(--blue-light),var(-
 .logo-hero{position:relative;justify-self:center;width:min(452px,100%)}
 .logo-stage{display:block;width:100%;margin:0;padding:6px 10px 2px;background:none;border:0;cursor:pointer;font:inherit;perspective:1150px;-webkit-tap-highlight-color:transparent}
 .logo-stage:focus-visible{outline:2px solid var(--blue-light);outline-offset:6px;border-radius:28px}
-.logo-tilt{display:block;transform-style:preserve-3d;will-change:transform}
+.logo-tilt{display:block;transform-style:preserve-3d;will-change:transform;transition:transform .25s ease-out}
 .logo-float{display:block;transform-style:preserve-3d;animation:logoFloat 5.5s ease-in-out infinite}
 @keyframes logoFloat{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-13px) rotate(.6deg)}}
 .logo-orbit-wrap{display:block;position:relative;aspect-ratio:1;transform-style:preserve-3d}
@@ -372,6 +372,12 @@ footer a:hover{color:#fff}
 .logo-stage.play .piece{animation:pieceLoop 7s var(--d,0s) infinite!important}
 .logo-stage.play .piece-core{animation-name:coreLoop!important}
 .logo-float{animation:logoFloat 5.5s ease-in-out infinite!important}
+</style>
+<style>
+@keyframes pieceLoop{0%,10%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}28%{transform:translate3d(calc(var(--dx)*2.2),calc(var(--dy)*2.2),70px) rotate(calc(var(--r)*1.6)) scale(1.08)}42%{transform:translate3d(calc(var(--dx)*2.4),calc(var(--dy)*2.4),80px) rotate(calc(var(--r)*1.8)) scale(1.09)}58%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}100%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}}
+@keyframes coreLoop{0%,10%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}28%{transform:translate3d(9%,-14%,110px) rotate(-12deg) scale(1.16)}42%{transform:translate3d(10%,-15%,120px) rotate(-14deg) scale(1.18)}58%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}100%{transform:translate3d(0,0,0) rotate(0deg) scale(1)}}
+.logo-stage.play .piece{animation:pieceLoop 6s var(--d,0s) infinite!important}
+.logo-stage.play .piece-core{animation-name:coreLoop!important}
 </style>
 </head>
 <body>
